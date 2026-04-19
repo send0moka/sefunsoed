@@ -108,7 +108,7 @@ export default buildConfig({
     // storage-adapter-placeholder
   ],
   email: nodemailerAdapter({
-    defaultFromAddress: 'noreply@sefunsoed.site',
+    defaultFromAddress: 'noreply@sefunsoed.vercel.app',
     defaultFromName: 'SEF Unsoed',
     // Use streamTransport for development to avoid SMTP connection
     transportOptions: {

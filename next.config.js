@@ -15,8 +15,6 @@ const nextConfig = {
     remotePatterns: [
       ...[
         NEXT_PUBLIC_SERVER_URL,
-        'https://sefunsoed.site',
-        'https://www.sefunsoed.site',
         'https://sefunsoed.vercel.app',
         ...(process.env.VERCEL_PROJECT_PRODUCTION_URL
           ? [`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`]
