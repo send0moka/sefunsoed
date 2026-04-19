@@ -151,12 +151,12 @@ export const AccordionPeopleBlock: React.FC<AccordionPeopleBlockProps> = (props)
     src?: string | { url?: string; filename?: string } | null,
   ): string | undefined => {
     if (typeof src === 'string' && src.trim() !== '') {
-      return src
+      return src.replace('sefunsoed.site', 'sefunsoed.vercel.app')
     }
 
     if (src && typeof src === 'object') {
       if (typeof src.url === 'string' && src.url.trim() !== '') {
-        return src.url
+        return src.url.replace('sefunsoed.site', 'sefunsoed.vercel.app')
       }
       if (typeof src.filename === 'string' && src.filename.trim() !== '') {
         return `/api/media/file/${src.filename}`

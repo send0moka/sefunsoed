@@ -237,13 +237,13 @@ export const CalendarBlock: React.FC<CalendarBlockProps> = (props) => {
   // Extract URL from various data formats
   const extractUrl = (src?: string | null | unknown): string | undefined => {
     if (typeof src === 'string' && src.trim() !== '') {
-      return src
+      return src.replace('sefunsoed.site', 'sefunsoed.vercel.app')
     }
 
     if (src && typeof src === 'object') {
       const obj = src as Record<string, unknown>
       if (typeof obj.url === 'string' && obj.url.trim() !== '') {
-        return obj.url
+        return obj.url.replace('sefunsoed.site', 'sefunsoed.vercel.app')
       }
       if (typeof obj.filename === 'string' && obj.filename.trim() !== '') {
         return `/api/media/file/${obj.filename}`

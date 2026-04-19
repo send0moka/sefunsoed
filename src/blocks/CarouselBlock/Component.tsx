@@ -77,7 +77,7 @@ export const CarouselBlock: React.FC<
             currentImage.image &&
             'url' in currentImage.image && (
               <Image
-                src={currentImage.image.url || ''}
+                src={currentImage.image.url?.replace('sefunsoed.site', 'sefunsoed.vercel.app') || ''}
                 alt={currentImage.alt || currentImage.image.alt || 'Carousel image'}
                 fill
                 className="object-cover rounded-2xl transition-all duration-500"

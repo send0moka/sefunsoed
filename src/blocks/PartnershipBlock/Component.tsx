@@ -65,12 +65,12 @@ export const PartnershipBlock: React.FC<PartnershipBlockProps> = (props) => {
     logo?: string | { url?: string; filename?: string } | null,
   ): string | undefined => {
     if (typeof logo === 'string' && logo.trim() !== '') {
-      return logo
+      return logo.replace('sefunsoed.site', 'sefunsoed.vercel.app')
     }
 
     if (logo && typeof logo === 'object') {
       if (typeof logo.url === 'string' && logo.url.trim() !== '') {
-        return logo.url
+        return logo.url.replace('sefunsoed.site', 'sefunsoed.vercel.app')
       }
       if (typeof logo.filename === 'string' && logo.filename.trim() !== '') {
         return `/api/media/file/${logo.filename}`
